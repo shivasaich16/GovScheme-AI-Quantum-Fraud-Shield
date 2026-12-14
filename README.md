@@ -1,8 +1,9 @@
+
 # GovScheme AI + Quantum Fraud Shield
 
 A local demonstration platform for auditing synthetic government-welfare applications using classical ML/NLP, PyTorch deep-learning models, a Qiskit simulator, reinforcement-learning triage, a Node.js API/WebSocket gateway, and a bit-packed MongoDB record format.
 
-> **Important:** This is an educational/demo fraud-risk scoring system, not a production eligibility or fraud decision service. Do not use its scores to deny benefits or make decisions about real people without validated models, legal review, human oversight, security controls, and independent testing.
+ **Important:** This is an educational/demo fraud-risk scoring system, not a production eligibility or fraud decision service. Do not use its scores to deny benefits or make decisions about real people without validated models, legal review, human oversight, security controls, and independent testing.
 
 ## Architecture
 
@@ -136,3 +137,7 @@ The bit-storage round-trip test verifies encode/decode and parity metadata. A pa
 ## Bit-level storage note
 
 The bit-packing module stores encoded logical fields in 32-bit words and records bit-oriented metrics. These application-level metrics do not mean MongoDB or the underlying disk physically writes individual bits; the operating system and storage engine use byte- and page-oriented I/O.
+=======
+# GovScheme-AI-Quantum-Fraud-Shield
+AI-powered government welfare fraud detection system using ML, Deep Learning, NLP, Reinforcement Learning, and Quantum Computing.
+>>>>>>> 93904f111ea36944bd1b70f296b8d82a43e124d2
