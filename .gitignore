@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mongo-data/
+*.log
+.DS_Store
+
+venvs/
+
+# Sensitive local database backup
+server/gov_fraud_bitstore_backup.json
+
+# Local environment files
+.env
+.env.*
+!.env.example
+server/.env
+
+# Local MongoDB data
+server/.mongo-data/
+
+# Local database credentials
+MONGO_DB_USER_2.txt

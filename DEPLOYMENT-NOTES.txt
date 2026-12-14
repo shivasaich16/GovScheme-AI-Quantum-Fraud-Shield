@@ -1,0 +1,15 @@
+# GovScheme AI + Quantum Fraud Shield — Clean Project Package
+
+This package preserves the uploaded project and places the optimized Python AI engine at `ai_engine/`.
+
+## Deployment layout
+- `ai_engine/`: FastAPI AI service (Render root directory: `ai_engine`)
+- `server/`: Node.js/Express + WebSocket backend (Render root directory: `server`)
+- `frontend/`: React + Vite frontend (Vercel root directory: `frontend`)
+
+## Important
+- Secret files, `.env` files, local virtual environments, `node_modules`, Git metadata, caches, and Python bytecode were excluded.
+- Create `server/.env` locally from your own credentials; do not commit it. On Render, set `MONGODB_URI`, `MONGODB_DB`, and `AI_ENGINE_URL` in the backend service environment.
+- Set frontend `VITE_API_URL` to the deployed Node backend URL in Vercel.
+- The free Render instance has 512 MB RAM. The Python service may still exceed this limit; successful packaging does not guarantee successful startup.
+- Test locally and inspect the AI engine's `requirements.txt` and startup logs before relying on the service.
